@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta>
+<style>
+body {
+    font-family: sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-image: url('mecca.jpg');
+}
+
+.form-container {
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 2rem;
+    background-image: url('bg1.jpg');
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+form {
+    display: grid;
+    grid-gap: 1rem;
+}
+
+label {
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+textarea {
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+select {
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    background-color: #007bff;
+    color: #fff;
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+</style>
+</body>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Badal Haji - Form Page</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="form-container">
+        <h2>Book Your Badal Hajj Here</h2>
+        <form id="badalhajjForm">
+            <label for="fullName">Arwah Full Name:</label>
+            <input type="text" id="fullName" name="fullName" required>
+			
+			<label for="heirName">Heir Name:</label>
+            <input type="text" id="heirName" name="heirName" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="phone">Phone:</label>
+            <input type="tel" id="phone" name="phone" required>
+
+            <label for="hajjType">Badal Package Type:</label>
+            <select id="hajjType" name="hajjType">
+                <option value="standard">Standard Package</option>
+            </select>
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="4"></textarea>
+			
+			<p><strong>Note:</strong> How we perform a Badal Hajj.</p>
+
+<p> Our representative will look for people who do the Badal Hajj from among the people
+  trusted people who are Arabs of Patani descent, the Tahfiz/Teachers
+  and Ustaz who resides in the city of Makkah Al-Mukaramah who has experience
+  extensive in performing Hajj and Umrah
+  Our representative will contact the hirer directly after completion, stating about
+  Badal Hajj which has been completed in the Mecca during that season.</p>
+<p> As a sign of Badal Hajj completed, representatives will provide items such as Certificates and Souvenirs.</p>
+
+            <button type="submit">Submit</button>
+			
+        </form>
+    </div>
+</body>
+</html>
