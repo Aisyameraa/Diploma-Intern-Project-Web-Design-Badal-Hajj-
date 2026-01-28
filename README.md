@@ -1,0 +1,1 @@
+This project is a static website developed to provide information about Badal Hajj services. The website explains the concept, requirements, procedures, and benefits of Badal Hajj for public understanding.
